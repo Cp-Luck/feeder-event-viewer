@@ -1,0 +1,4 @@
+order,type,name,on_tap,status,fault_here
+1,breaker,Bkr 1305,no,Closed,no
+2,fuse,F-207,yes,Blown,yes
+3,switch,Sw 415,no,Closed,no

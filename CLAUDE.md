@@ -8,7 +8,7 @@ On Mac or Linux use `.venv/bin/python` in place of `.venv\Scripts\python`.
 
     py -m venv .venv
     .venv\Scripts\python -m pip install -r requirements.txt
-    .venv\Scripts\python -m pytest        # 46 tests
+    .venv\Scripts\python -m pytest        # 53 tests
     py start_viewer.py                     # start the app and open the browser
 
 ## Project notes

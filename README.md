@@ -54,6 +54,8 @@ Run `python -m pytest`. The tests cover:
 
 One more test compares the fundamental RMS with the currents the relay itself wrote in line 6 of the file. They agree within 1 A on IA, IB, IC and IG.
 
+To try other events by hand, such as a fault that a fuse clears or a damaged file, follow the checklist in [`test_cases/README.md`](test_cases/README.md). Those events are fictional, made by editing the sample.
+
 ## Lessons learned
 
 I came to this project as a software developer who was new to electric utilities. These are the main things I took from it.

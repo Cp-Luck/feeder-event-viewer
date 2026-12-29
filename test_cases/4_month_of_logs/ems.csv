@@ -1,0 +1,18 @@
+Type,Date/Time,Origin,Description,Event,Value
+SCADA Event,9/1/2026 07:15:01,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Disabled
+SCADA Event,9/1/2026 07:15:01,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Enabled
+SCADA Event,9/4/2026 07:15:04,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Disabled
+SCADA Event,9/4/2026 07:15:04,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Enabled
+SCADA Event,9/8/2026 07:15:08,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Disabled
+SCADA Event,9/8/2026 07:15:08,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Enabled
+SCADA Event,9/11/2026 07:15:01,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Disabled
+SCADA Event,9/11/2026 07:15:01,MAPLE,MP 13 FDR 1201 Recloser,"operator2, Operator Control",Enabled
+SCADA Event,9/14/2026 14:32:08,MAPLE,MP 13 BKR 1201 Status,DEVICE CHANGE OF STATE,Open
+SCADA Event,9/14/2026 14:32:08,MAPLE,MP 13 BKR 1201 Alarm,Relay Trip/Trouble,Alarm
+SCADA Event,9/14/2026 14:32:13,MAPLE,MP 13 BKR 1201 Status,DEVICE CHANGE OF STATE,Closed
+SCADA Event,9/14/2026 14:32:14,MAPLE,MP 13 BKR 1201 Alarm,RETURN TO NORMAL,Clear
+SCADA Event,9/14/2026 14:40:51,MAPLE,MP 13 BKR 1207 Status,"operator1, New tag",Recloser Off
+SCADA Event,9/14/2026 14:58:30,MAPLE,MP 13 FDR 1201 Recloser,"operator1, Operator Control",Disabled
+SCADA Event,9/14/2026 16:21:12,MAPLE,MP 13 FDR 1201 Recloser,"operator1, Operator Control",Enabled
+SCADA Event,9/21/2026 03:41:20,MAPLE,MP 13 BKR 1201 Status,DEVICE CHANGE OF STATE,Open
+SCADA Event,9/21/2026 03:41:25,MAPLE,MP 13 BKR 1201 Status,DEVICE CHANGE OF STATE,Closed
