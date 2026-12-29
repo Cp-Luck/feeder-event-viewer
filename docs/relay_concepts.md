@@ -1,6 +1,6 @@
 # Relay concepts behind the screen
 
-The app shows facts only. This page explains them, using the sample event, so you can talk through it.
+The app shows facts only. This page explains the ideas behind them, using the sample event.
 
 ## The event in five sentences
 
@@ -57,10 +57,3 @@ The one-cycle filter cancels a *constant* offset exactly but lets part of a *dec
 ## Why the clocks disagree
 
 The relay trip is at 14:32:06.420, but EMS shows the breaker open at 14:32:08. The relay stamps its own record to the millisecond. EMS often stamps a change when it polls the station or receives the message, and its clock may differ. Use relay times for the order of fast events.
-
-## Likely interview questions
-
-- *What does 52A do in your chart?* It confirms the breaker opened. It drops at 62.5 ms, about 7 ms after the current stops, because it is a separate auxiliary contact and not the main contacts.
-- *How do you know your calculation is right?* It matches known test signals and the currents the relay reported itself, within 1 A.
-- *How do you know the file is not damaged?* Every line has a checksum, and the app checks each one.
-- *What would you add next?* Relay and fuse curves, to compare operating times.
