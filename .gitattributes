@@ -1,0 +1,2 @@
+# Relay files carry a checksum per line. Git must never change their line endings.
+*.CEV binary

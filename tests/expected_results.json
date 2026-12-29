@@ -1,0 +1,90 @@
+{
+ "event": "BG",
+ "trig_sample": 80,
+ "samples": 256,
+ "ch": {
+  "IA": {
+   "max_fundamental_A": 182.7,
+   "max_1cycle_rms_A": 182.7,
+   "max_instantaneous_A": 260.2,
+   "prefault_A": 182.4
+  },
+  "IB": {
+   "max_fundamental_A": 3749.2,
+   "max_1cycle_rms_A": 4453.8,
+   "max_instantaneous_A": 7411.9,
+   "prefault_A": 186.3
+  },
+  "IC": {
+   "max_fundamental_A": 190.9,
+   "max_1cycle_rms_A": 190.9,
+   "max_instantaneous_A": 267.3,
+   "prefault_A": 190.1
+  },
+  "IG": {
+   "max_fundamental_A": 3634.0,
+   "max_1cycle_rms_A": 4349.3,
+   "max_instantaneous_A": 7216.7,
+   "prefault_A": 6.7
+  }
+ },
+ "bits": {
+  "51P": [
+   {
+    "ms_from_trigger": 0.0,
+    "state": 1
+   },
+   {
+    "ms_from_trigger": 70.8,
+    "state": 0
+   }
+  ],
+  "51G": [
+   {
+    "ms_from_trigger": -4.2,
+    "state": 1
+   },
+   {
+    "ms_from_trigger": 70.8,
+    "state": 0
+   }
+  ],
+  "50P1": [
+   {
+    "ms_from_trigger": 4.2,
+    "state": 1
+   },
+   {
+    "ms_from_trigger": 62.5,
+    "state": 0
+   }
+  ],
+  "50G1": [
+   {
+    "ms_from_trigger": 0.0,
+    "state": 1
+   },
+   {
+    "ms_from_trigger": 62.5,
+    "state": 0
+   }
+  ],
+  "TRIP": [
+   {
+    "ms_from_trigger": 0.0,
+    "state": 1
+   }
+  ],
+  "52A": [
+   {
+    "ms_from_trigger": 62.5,
+    "state": 0
+   }
+  ]
+ },
+ "on_at_trip": [
+  "51P",
+  "51G",
+  "50G1"
+ ]
+}

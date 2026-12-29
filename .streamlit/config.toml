@@ -1,0 +1,15 @@
+[browser]
+gatherUsageStats = false   # the app makes no internet calls while it runs
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 20
+
+[theme]
+base = "light"
+primaryColor = "#1b2430"
+textColor = "#1b2430"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f4f7"
