@@ -2,6 +2,8 @@
 
 Reads one relay event file and two operations logs, then shows what the records say about one feeder fault on a single screen. It is a Python app with no AI, and it makes no internet calls while it runs.
 
+**[Open the live app](https://feeder-event-viewer-tfc8uappppsrwiphyrufh9zl.streamlit.app)** and select **Load sample event**. If the app is asleep, wake it and give it a minute. Please don't upload real utility files.
+
 **All data in this repository is fictional.** The feeder, devices, people and events are made up.
 
 ![The app showing the sample event](docs/screenshot.png)
