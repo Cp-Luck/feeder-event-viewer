@@ -17,6 +17,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+After setup, `python start_viewer.py` does the last step for you: it uses `.venv`, skips Streamlit's first-run email prompt and opens the browser.
+
 Select **Load sample event**, or add your own files on the left.
 
 ## Files
@@ -28,6 +30,7 @@ Select **Load sample event**, or add your own files on the left.
 | `logs.py` | Read the EMS log, SOC log and device list, and build the timeline |
 | `oneline.py` | Draw the one-line as SVG |
 | `app.py` | The screen only |
+| `start_viewer.py` | Start the app and open the browser |
 | `docs/relay_concepts.md` | The protection ideas behind the screen |
 
 ## Two RMS values
