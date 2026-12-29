@@ -54,6 +54,33 @@ Run `python -m pytest`. The tests cover:
 
 One more test compares the fundamental RMS with the currents the relay itself wrote in line 6 of the file. They agree within 1 A on IA, IB, IC and IG.
 
+## Lessons learned
+
+I came to this project as a software developer who was new to electric utilities. These are the main things I took from it.
+
+**Utility infrastructure**
+
+- How a distribution feeder is laid out: a substation bus, a breaker, switches, and fuses on the side branches (laterals).
+- Why devices are layered. In the sample event, the breaker cycled once and a fuse was found blown on the lateral where the fault was.
+
+**Terminology**
+
+- Relays use standard device numbers: 50 is instantaneous overcurrent, 51 is time overcurrent, and 52A is a contact that shows whether the breaker is closed.
+- *Pickup* is when a relay element sees enough current to act. *Trip* is when the relay tells the breaker to open. The breaker takes a little longer to open.
+- "BG" means a fault from B phase to ground.
+
+**SCADA and operations**
+
+- One event leaves several records. The relay has milliseconds, the EMS log has seconds, and the dispatcher's (SOC) log may only have minutes.
+- Clocks have to be lined up first. The relay clock in the sample is seven hours ahead of local time.
+- In a separate practice project with a simulated substation, I learned how DNP3 points, polling, events and select-before-operate fit together.
+
+**Working with field data**
+
+- File formats have hidden rules. CEV samples are scaled so that a sine wave's peak equals its RMS value, and every line has a checksum.
+- "Fault current" depends on how it is measured. DC offset makes the 1-cycle RMS higher than the fundamental RMS early in a fault.
+- A tool like this should show facts and leave the judgment to engineers.
+
 ## Limits
 
 - One feeder and one relay file per event. Export logs that cover only that event, because the app does not filter by date.
